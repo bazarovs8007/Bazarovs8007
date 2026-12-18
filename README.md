@@ -25,38 +25,19 @@
 
 ```python
 class BSSH8007:
-
     name = "Sayfiddin Bazarov"
     username = "bazarovs8007"
     role = "Independent Developer"
 
-    languages = [
-        "Python",
-        "HTML",
-        "CSS"
-    ]
-
-    frameworks = [
-        "Django"
-    ]
-
-    databases = [
-        "SQLite"
-    ]
-
-    tools = [
-        "Git",
-        "GitHub",
-        "VS Code"
-    ]
+    languages = ["Python", "HTML", "CSS"]
+    frameworks = ["Django"]
+    databases = ["SQLite"]
+    tools = ["Git", "GitHub", "VS Code"]
 
     motto = "E'tiqodimiz butun, ilmimiz mantiqiy."
 
     def build(self):
         return "Turning ideas into reality."
-
-    def mission(self):
-        return "Think. Build. Improve."
 ```
 
 <p align="center">
@@ -119,8 +100,7 @@ class BSSH8007:
   <tr>
     <td width="50%" valign="top">
       <h3>🟢 BYOF OS</h3>
-      <b>Platform Ecosystem</b>
-      <br/><br/>
+      <b>PLATFORM ECOSYSTEM</b><br/><br/>
       A developing digital ecosystem featuring:
       <ul>
         <li>Dashboard & Theme Engine</li>
@@ -134,8 +114,7 @@ class BSSH8007:
     </td>
     <td width="50%" valign="top">
       <h3>⚡ FUTURE PROJECTS</h3>
-      <b>Development Laboratory</b>
-      <br/><br/>
+      <b>DEVELOPMENT LABORATORY</b><br/><br/>
       A space for:
       <ul>
         <li>Python Applications</li>
@@ -213,15 +192,12 @@ class BSSH8007:
   <b>Technology is a tool. Imagination is the limit.</b>
 </p>
 
-<br/>
-
 <h1 align="center">
   🟢 ALL SYSTEMS ONLINE
 </h1>
 
 <p align="center">
-  <i>"E'tiqodimiz butun, ilmimiz mantiqiy."</i>
-  <br/>
+  <i>"E'tiqodimiz butun, ilmimiz mantiqiy."</i><br/>
   <b>— Bazarovssh</b>
 </p>
 
